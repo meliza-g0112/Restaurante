@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Brioche-reservas</title>
+    <link rel="stylesheet" href="Assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="Assets/css/footer.css">
+</head>
+<body>
+    <!--MAPA DE NAVEGACION O MENU-->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success">
+  <div class="container">
+    <a class="navbar-brand" href="#">La Brioche </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="menu.html">Menu</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link" href="reservas.html">Reservas</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="contacto.html">Contacto</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container mt-5">
+  <h2 class="text-center">Reservas</h2>
+  <form action="">
+    <div class="mb-3">
+       <label for="nombre" class="form-label">Nombre:</label>
+        <input type="text" name="" placeholder="eje: Miguel Angel Bermudez Ruiz"  class="form-control" id="nombre">
+    </div>
+    <div class="mb-3">
+       <label for="correo" class="form-label">E-Mail:</label>
+        <input type="email" name="" placeholder="eje: tucorreo@gmail.com" class="form-control" id="correo">
+    </div>
+    <div class="mb-3">
+        <label for="fecha" class="form-label">Fecha</label>
+        <input type="date" name="" class="form-control" id="fecha" >
+    </div>
+    <div class="mb-3">
+      <label for="hora" class="form-label">Hora</label>
+      <input type="time" name="" class="form-control" id="hora">
+    </div>
+    <div class="mb-3">
+      <label for="personas" class="form-label">Numero de personas</label>
+      <br>
+      <select name="" id="personas">
+        <option value=""disabled selected>Selecciona una opcion...</option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4+">4+</option>
+      </select>
+    </div>
+    <div>
+      
+      <label for="menjase" class="form-label" id="mensaje">Mensaje</label>
+      <textarea name="" id="" class="form-control rows='4'"></textarea>
+    </div>
+    <div>
+      <button class="btn btn-success mt-3" onclick="contactar()">Enviar</button>
+    </div>
+    
+    <script src="Assets/js/bootstrap.bundle.min.js"></script>
+    <script src="Assets/js/appcontactar.js"></script>
+  </form>
+</div>
+
+ <script src="Assets/js/bootstrap.bundle.min.js"></script>
+</body>
+<br>
+<br>
+<br>
+<footer class="footer">
+  <div class="text-center mt-5 footer-buttom">
+    <p>2026 La Brioche. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+</html>
